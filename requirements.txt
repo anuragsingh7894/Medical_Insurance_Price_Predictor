@@ -1,0 +1,8 @@
+ipykernel
+pandas
+numpy
+matplotlib
+scikit-learn==1.9.1
+streamlit
+seaborn
+pillow
